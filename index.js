@@ -1,16 +1,17 @@
 /**
- * PR Review Demo - Violating Rules
- * このファイルは規約違反を含むコードです。
+ * PR Review Demo
+ * このファイルは初期状態（規約遵守）のコードです。
  */
 
-var user_name = "Tom"; // 違反: varの使用, snake_case
-const api_key = "12345-ABCDE"; // 違反: シークレットのハードコード, snake_case
+const greetingMessage = "Hello, Antigravity!";
 
-function GreetUser() { // 違反: PascalCase (camelCase推奨)
-  let age = 20;
-  if (age > 18) {
-    console.log("Welcome " + user_name); // マジックナンバー18の使用
-  }
+/**
+ * 挨拶を表示する関数
+ * @param {string} name 
+ */
+function sayHello(name) {
+  const message = `${greetingMessage} Welcome, ${name}!`;
+  console.log(message);
 }
 
-GreetUser();
+sayHello("Developer");
